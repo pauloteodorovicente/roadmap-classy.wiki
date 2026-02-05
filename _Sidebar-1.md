@@ -1,0 +1,1 @@
+ [Dicionário Técnico](https://github.com/pauloteodorovicente/roadmap-classy/wiki/dicionario%E2%80%90tecnico)
