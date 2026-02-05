@@ -1,4 +1,4 @@
-# ✍️ Guia Mestre de Markdown Classy.co
+# ✍️ Guia Mestre de Markdown Classyco
 
 Este documento contém todos os padrões de formatação suportados pelo GitHub (GFM), garantindo que nossa documentação seja profissional e legível.
 
