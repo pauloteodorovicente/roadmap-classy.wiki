@@ -7,6 +7,9 @@ Use de 1 a 6 sustenidos (#) para definir a hierarquia.
 # Título Nível 1
 ## Título Nível 2
 ### Título Nível 3
+#### Título Nível 4
+##### Título Nível 5
+###### Título Nível 6
 
 ## 2. Ênfase e Estilo
 * **Negrito:** `**texto**` ou `__texto__`
