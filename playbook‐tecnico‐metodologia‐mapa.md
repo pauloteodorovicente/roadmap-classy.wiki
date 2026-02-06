@@ -196,7 +196,7 @@ Mantenha estes documentos sempre atualizados na **Wiki** do seu repositório pri
 | `guia-de-markdown` | Como formatar documentação |
 | `taxonomia-de-projetos` | Diferença entre Gem, App, Sistema |
 | `dicionario-tecnico` | Glossário de termos |
-| `metodologia-mapa` | Este documento (workflow) |
+| `playbook-tecnico-metodologia-mapa` | Este documento (workflow) |
 | `configuracao-ambiente` | Instalação de Node, Claude Code, etc |
 
 ---
