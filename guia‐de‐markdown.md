@@ -1,185 +1,313 @@
-# ✍️ Guia Mestre de Markdown Classyco
+# ✍️ Guia Mestre de Markdown Classy.co
 
 Este documento contém todos os padrões de formatação suportados pelo GitHub (GFM), garantindo que nossa documentação seja profissional e legível.
 
-## 1. Títulos (Headers)
-Use de 1 a 6 sustenidos (#) para definir a hierarquia.
-# Título Nível 1
-## Título Nível 2
-### Título Nível 3
-#### Título Nível 4
-##### Título Nível 5
-###### Título Nível 6
-
-## 2. Ênfase e Estilo
-* **Negrito:** `**texto**` ou `__texto__`
-* *Itálico:* `*texto*` ou `_texto_`
-* ~~Tachado:~~ `~~texto~~`
-* **_Negrito e Itálico:_** `**_texto_**`
-
-## 3. Listas
-### Não Ordenadas
-* Item A
-* Item B
-    * Sub-item B1 (use 4 espaços de recuo)
-
-### Ordenadas
-1. Primeiro item
-2. Segundo item
-
-### Listas de Tarefas (Checklists)
-- [x] Tarefa concluída
-- [ ] Tarefa pendente
-
-## 4. Blocos de Código e Sintaxe
-### Código em linha
-Use para termos técnicos no meio de frases: `npm install`.
-
-### Blocos de Código (com realce de cor)
-Sempre indique a linguagem após as três crases iniciais:
-
-```
-```javascript
-function saudacao() {
-  console.log("Olá, Classy!");
-}
-
-```
-
-## 5. Links e Imagens
-* **Link Externo:** [Texto do link](https://google.com)
-* **Link para Arquivo Interno:** [Manual](MANUAL_DE_ORGANIZACAO.md)
-* **Imagem:** `![Descrição da imagem](URL_DA_IMAGEM)`
-
-## 6. Tabelas
-Use barras verticais e hífens para alinhar. O `:` define o alinhamento.
-
-| Recurso | Descrição | Status |
-| :--- | :----: | ---: |
-| Auth | Login via Google | 100% |
-| Database | Supabase | 50% |
-
-## 7. Citações (Blockquotes)
-> "A IA não substitui o humano, ela o amplifica."
-
-## 8. Linha Horizontal (Divisor)
-Use três hífens ou asteriscos para separar seções:
 ---
 
-## 9. Notas de Rodapé
-Aqui está uma frase com nota.[^1]
+## 📑 Índice Rápido
 
-[^1]: Esta é a explicação da nota de rodapé que aparecerá no fim da página.
+- [Básico](#básico) - Títulos, ênfase, listas
+- [Código](#código) - Inline e blocos
+- [Links & Mídia](#links-e-mídia) - URLs, imagens, tabelas
+- [Elementos Especiais](#elementos-especiais) - Citações, divisores, rodapés
+- [Avançado](#avançado) - Alertas, diagramas, mapas, seções recolhidas
 
-## 10. Menções e Emojis
-* **Mencionar Usuário:** @pauloteodorovicente
-* **Emojis:** Utilize códigos como `:rocket:` para 🚀 ou `:bulb:` para 💡.
+---
 
-# 🐙 Formatações avançadas
+## 🔤 Básico
 
-## Alertas
+### 1. Títulos (Headers)
+Use de 1 a 6 sustenidos (#) para definir a hierarquia.
+````markdown
+# Título Nível 1 (Nome do Projeto)
+## Título Nível 2 (Seções Principais)
+### Título Nível 3 (Sub-tópicos)
+#### Título Nível 4 (Detalhes)
+##### Título Nível 5 (Raramente usado)
+###### Título Nível 6 (Quase nunca usado)
+````
 
-Alertas são uma extensão Markdown baseada na sintaxe blockquote que você pode usar para enfatizar informações críticas. Eles são exibidos com cores e ícones distintos para indicar a importância do conteúdo.
+**Quando usar:** H1 para o título do documento, H2 para seções principais, H3+ para sub-divisões.
 
+---
+
+### 2. Ênfase e Estilo
+````markdown
+**Negrito** para termos críticos ou palavras-chave
+*Itálico* para notas ou termos estrangeiros
+~~Tachado~~ para indicar conteúdo obsoleto
+**_Negrito e Itálico_** para ênfase extrema (use com moderação)
+````
+
+**Quando usar:** 
+- Negrito → Conceitos importantes que o leitor deve memorizar
+- Itálico → Observações secundárias ou termos técnicos
+- Tachado → Funcionalidades descontinuadas
+
+---
+
+### 3. Listas
+
+#### Listas Não Ordenadas (Bullets)
+````markdown
+* Item A
+* Item B
+    * Sub-item B1 (use 4 espaços ou 1 tab)
+    * Sub-item B2
+````
+
+**Quando usar:** Para listar itens sem ordem de prioridade.
+
+#### Listas Ordenadas (Numeradas)
+````markdown
+1. Primeiro passo
+2. Segundo passo
+3. Terceiro passo
+````
+
+**Quando usar:** Para instruções sequenciais ou rankings.
+
+#### Listas de Tarefas (Checklists)
+````markdown
+- [x] Tarefa concluída
+- [ ] Tarefa pendente
+- [ ] Outra tarefa
+````
+
+**Quando usar:** Para acompanhar progresso de projetos ou reuniões.
+
+---
+
+## 💻 Código
+
+### Código em Linha
+Use para termos técnicos no meio de frases: `npm install` ou `function()`.
+````markdown
+Execute o comando `npm start` para iniciar o servidor.
+````
+
+**Quando usar:** Para comandos, variáveis, ou nomes de arquivos mencionados no texto.
+
+---
+
+### Blocos de Código (Com Syntax Highlighting)
+Sempre indique a linguagem após as três crases iniciais para ativar as cores.
+
+**JavaScript:**
+````javascript
+function saudacao(nome) {
+  console.log(`Olá, ${nome}!`);
+}
+````
+
+**Bash/Terminal:**
+````bash
+npm install
+git commit -m "Adiciona feature X"
+````
+
+**JSON:**
+````json
+{
+  "nome": "Classy.co",
+  "versao": "1.0.0"
+}
+````
+
+**Quando usar:** Para mostrar exemplos de código, comandos de terminal, ou configurações.
+
+---
+
+## 🔗 Links e Mídia
+
+### Links
+````markdown
+[Texto do link](https://google.com) - Link externo
+[Manual](MANUAL_DE_ORGANIZACAO.md) - Link para arquivo no repo
+[Ir para seção](#código) - Link para seção dentro do documento
+````
+
+### Imagens
+````markdown
+![Texto alternativo](URL_DA_IMAGEM)
+![Logo Classy](https://exemplo.com/logo.png)
+````
+
+**Dica:** O "texto alternativo" aparece quando a imagem não carrega, e é importante para acessibilidade.
+
+---
+
+### Tabelas
+````markdown
+| Coluna 1 | Coluna 2 | Coluna 3 |
+| :------- | :------: | -------: |
+| Esquerda | Centro   | Direita  |
+| Auth     | 100%     | Pronto   |
+````
+
+**Alinhamento:**
+- `:---` = Esquerda
+- `:---:` = Centro
+- `---:` = Direita
+
+**Quando usar:** Para comparações, especificações técnicas, ou roadmaps.
+
+---
+
+## 🎨 Elementos Especiais
+
+### Citações (Blockquotes)
+````markdown
+> "A IA não substitui o humano, ela o amplifica."
+> 
+> — Metodologia Classy
+````
+
+**Quando usar:** Para destacar frases importantes, princípios da empresa, ou citações de referências.
+
+---
+
+### Linha Horizontal (Divisor)
+````markdown
+---
+````
+
+**Quando usar:** Para separar seções grandes ou marcar mudanças de contexto.
+
+---
+
+### Notas de Rodapé
+````markdown
+Este é um conceito importante[^1] que precisa de explicação adicional.
+
+[^1]: Aqui está a explicação detalhada que aparece no fim da página.
+````
+
+**Quando usar:** Para referências, definições técnicas, ou notas que quebrariam o fluxo do texto.
+
+---
+
+### Menções e Emojis
+````markdown
+Mencionar usuário: @pauloteodorovicente
+Emojis: :rocket: → 🚀 | :bulb: → 💡 | :fire: → 🔥
+````
+
+**Lista de emojis:** [Cheat Sheet Completo](https://github.com/ikatyang/emoji-cheat-sheet)
+
+---
+
+## 🐙 Avançado
+
+### Alertas (GitHub-Specific)
+Use para destacar informações críticas com cores e ícones.
+````markdown
 > [!NOTE]
-> Useful information that users should know, even when skimming content.
+> Informação útil que o leitor deve saber.
 
 > [!TIP]
-> Helpful advice for doing things better or more easily.
+> Dica para fazer algo melhor ou mais rápido.
 
 > [!IMPORTANT]
-> Key information users need to know to achieve their goal.
+> Informação chave para atingir o objetivo.
 
 > [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
+> Atenção urgente para evitar problemas.
 
 > [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
+> Alerta sobre riscos ou consequências negativas.
+````
 
-## Seção recolhida
+**Quando usar:**
+- `NOTE` → Contexto adicional
+- `TIP` → Melhores práticas
+- `IMPORTANT` → Requisitos obrigatórios
+- `WARNING` → Erros comuns
+- `CAUTION` → Riscos de segurança/dados
 
-Você pode recolher temporariamente seções do seu Markdown criando uma seção expandida que o leitor pode optar por expandir. Por exemplo, quando você deseja incluir detalhes técnicos em um comentário do problema que pode não ser relevante ou interessante para todos os leitores, você pode colocar esses detalhes em uma seção recolhida.
+---
 
-Qualquer Markdown dentro do bloco `<details>` estará recolhido até que o leitor clique em para expandir os detalhes.
-
-No bloco `<details>`, use a marca `<summary>` para que os leitores saibam o que está dentro dele. O rótulo aparece à direita de .
-
+### Seções Recolhidas (Collapsible Sections)
+Útil para detalhes técnicos longos que nem todos precisam ler.
+````markdown
 <details>
+<summary>Clique para expandir: Detalhes da Configuração</summary>
 
-<summary>Tips for collapsed sections</summary>
+### Passos de Instalação
 
-### You can add a header
-
-You can add text within a collapsed section.
-
-You can add an image or a code block, too.
-
-```ruby
-   puts "Hello World"
+1. Instale o Node.js
+2. Execute `npm install`
+3. Configure as variáveis de ambiente
+```bash
+DATABASE_URL=sua_url_aqui
 ```
 
 </details>
+````
 
-## Diagramas do Mermaid
+**Quando usar:** Para logs de erro, configurações opcionais, ou FAQs extensas.
 
-O Mermaid é uma ferramenta inspirada em Markdown que transforma texto em diagramas. Por exemplo, o Mermaid pode interpretar gráficos de fluxo, diagramas de sequência, gráficos de pizza e muito mais.
+---
 
-Para criar um diagrama do Mermaid, adicione a sintaxe do Mermaid dentro de um bloco de código isolado com o identificador de linguagem mermaid. 
+### Diagramas com Mermaid
+Crie fluxogramas, diagramas de sequência e mais usando sintaxe de texto.
 
-Por exemplo, você pode criar um fluxograma especificando valores e setas.
-
-Here is a simple flow chart:
-
-```mermaid
+**Fluxograma:**
+````mermaid
 graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
+    A[Ideia] --> B[Briefing];
+    B --> C[PRD];
+    C --> D[Desenvolvimento];
+    D --> E[Deploy];
+````
 
-## Mapas
+**Diagrama de Sequência:**
+````mermaid
+sequenceDiagram
+    User->>API: Faz login
+    API->>Database: Valida credenciais
+    Database-->>API: Retorna token
+    API-->>User: Acesso liberado
+````
 
-É possível usar a sintaxe GeoJSON ou TopoJSON para criar mapas interativos. Para criar um mapa, adicione GeoJSON ou TopoJSON em um bloco de código protegido com o identificador de sintaxe geojson ou topojson. 
+**Quando usar:** Para documentar arquitetura, fluxos de trabalho, ou processos complexos.
 
-```geojson
+[Documentação completa do Mermaid](https://mermaid.js.org/)
+
+---
+
+### Mapas Interativos (GeoJSON)
+Visualize dados geográficos diretamente no GitHub.
+````geojson
 {
   "type": "FeatureCollection",
   "features": [
     {
       "type": "Feature",
-      "id": 1,
       "properties": {
-        "ID": 0
+        "name": "Escritório Classy.co"
       },
       "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -90,
-              35
-            ],
-            [
-              -90,
-              30
-            ],
-            [
-              -85,
-              30
-            ],
-            [
-              -85,
-              35
-            ],
-            [
-              -90,
-              35
-            ]
-          ]
-        ]
+        "type": "Point",
+        "coordinates": [-49.2731, -25.4284]
       }
     }
   ]
 }
-```
+````
+
+**Quando usar:** Para projetos com componente geográfico (entregas, lojas, eventos).
+
+---
+
+## 🎯 Regras de Ouro
+
+1. **Use H1 apenas uma vez** (título do documento)
+2. **Evite emojis em excesso** (2-3 por seção é suficiente)
+3. **Prefira listas a parágrafos longos** (facilita escaneamento)
+4. **Sempre indique a linguagem nos blocos de código** (ativa syntax highlighting)
+5. **Teste seus links** antes de fazer commit
+
+---
+
+*Última atualização: Fevereiro 2026*
